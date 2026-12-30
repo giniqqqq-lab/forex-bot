@@ -24,7 +24,7 @@ for name,sym in pairs.items():
   lo=min(x[3] for x in box)
   age=time.time()-last[0]
   print(name,last[4],small,hi,lo,age)
-  if small and 300<age<900:
+  if small and age<900:
    if last[4]>hi: send(name+" شراء محتمل، كسر لفوق "+str(last[4]))
    if last[4]<lo: send(name+" بيع محتمل، كسر لتحت "+str(last[4]))
  except Exception as e:
