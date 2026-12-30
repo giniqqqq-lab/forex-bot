@@ -17,7 +17,7 @@ for name,sym in pairs.items():
  try:
   rows=get(sym)
   if len(rows)<62: continue
-  box=rows[-11:-1]
+  box=rows[-12:-2]
   last=rows[-2]
   small=all(abs(x[4]-x[1])/x[4]<0.0008 for x in box)
   hi=max(x[2] for x in box)
